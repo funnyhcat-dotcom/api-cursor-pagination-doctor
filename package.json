@@ -1,0 +1,49 @@
+{
+  "name": "api-cursor-pagination-doctor",
+  "version": "0.1.0",
+  "description": "Audit API cursor pagination docs for parameters, response shape, traversal, limits, ordering, opaque cursors, errors, SDK loops, and performance notes.",
+  "type": "module",
+  "bin": {
+    "api-cursor-pagination-doctor": "bin/api-cursor-pagination-doctor.js"
+  },
+  "scripts": {
+    "check": "node --test && node bin/api-cursor-pagination-doctor.js examples/good.md --min-score 90 && node bin/api-cursor-pagination-doctor.js examples/bad.md --min-score 90 --expect-fail",
+    "test": "node --test"
+  },
+  "keywords": [
+    "api",
+    "pagination",
+    "cursor",
+    "documentation",
+    "cli",
+    "sdk",
+    "developer-tools"
+  ],
+  "author": "funnyhcat-dotcom",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "examples/",
+    "docs/",
+    "assets/",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/funnyhcat-dotcom/api-cursor-pagination-doctor.git"
+  },
+  "bugs": {
+    "url": "https://github.com/funnyhcat-dotcom/api-cursor-pagination-doctor/issues"
+  },
+  "homepage": "https://github.com/funnyhcat-dotcom/api-cursor-pagination-doctor#readme",
+  "exports": {
+    "./package.json": "./package.json",
+    ".": "./src/index.js"
+  }
+}
